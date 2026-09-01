@@ -52,8 +52,8 @@ window.HOPE_DATA = {
       },
       {
         "kind": "website",
-        "label": "CipherPulse",
-        "url": "https://cipherpulse.netlify.app",
+        "label": "d0tslash.dev",
+        "url": "https://d0tslash.dev",
         "resume": true
       },
       {
@@ -89,10 +89,11 @@ window.HOPE_DATA = {
       }
     ],
     "interests": [
-      "technical writing (CipherPulse blog)",
-      "competitive handball",
-      "mentoring aspiring cybersecurity professionals",
-      "football"
+      "Detection engineering with MITRE ATT&CK mapping"
+      "Building open-source security tools"
+      "CTF competitions and technical writing"
+      "Security conference community"
+      "Competetive Gaming and team sports"
     ]
   },
   "experience": [
@@ -286,6 +287,48 @@ window.HOPE_DATA = {
   ],
   "projects": [
     {
+  "id": "brightpath-soc-home-lab",
+  "name": "Brightpath Analytics SOC Home Lab",
+  "tagline": "Wazuh SIEM home lab · baseline-driven detection rules · Docker-based 4-host environment",
+  "dates": null,
+  "is_active": true,
+  "domain": "github.com",
+  "initial": "B",
+  "best_metric": "5 log sources flowing, 1.2–2.2s FIM latency, baselines documented",
+  "description": "A production-grade SOC home lab built on Wazuh SIEM orchestrating a realistic 4-host Brightpath Analytics environment (nginx + Node.js SaaS, PostgreSQL, bastion access). Every detection rule is anchored to a written baseline assumption — no blog-copied signatures. Five log sources flow in real-time: sshd, Snoopy exec logging, filesystem integrity monitoring, nginx access/error, PostgreSQL audit. Realtime FIM latency verified at 1.2–2.2 seconds write-to-alert. Infrastructure automated via Makefile (make up/down/verify). Phase 1–2 (scenario + infrastructure) complete and verified; Phases 3–6 (rules, attack simulation, validation, MITRE mapping, triage runbooks) in progress.",
+  "impact": "Demonstrates detection engineering discipline: baseline-first thinking, measured performance (FIM latency), secure secrets (rotation enforced, no plaintext in repo), honest gaps documentation (GAPS.md). The end-to-end B-PROC-01 rule (web RCE → shell capture) validates the full telemetry chain from endpoint to dashboard alert.",
+  "skills": [
+    {
+      "name": "Wazuh SIEM",
+      "category": "tools"
+    },
+    {
+      "name": "Detection Engineering",
+      "category": "domain"
+    },
+    {
+      "name": "Baseline Development",
+      "category": "methods"
+    },
+    {
+      "name": "Docker & Docker Compose",
+      "category": "tools"
+    },
+    {
+      "name": "Filesystem Integrity Monitoring (FIM)",
+      "category": "domain"
+    },
+    {
+      "name": "Linux Logging & Audit",
+      "category": "domain"
+    }
+  ],
+  "link": {
+    "url": "https://github.com/thapaswin125/soc-home-lab",
+    "label": "View on GitHub"
+  }
+}
+    {
       "id": "zerowire",
       "name": "ZeroWire",
       "tagline": "Self-updating 0day/CVE threat-intel digest · human-in-the-loop pipeline",
@@ -422,7 +465,49 @@ window.HOPE_DATA = {
         "url": "https://github.com/thapaswin125/redflag",
         "label": "View on GitHub"
       }
+    },
+    {
+      "id": "nids-using-ml",
+      "name": "Network Intrusion Detection System (ML)",
+      "tagline": "ML-powered network IDS · multi-classifier threat detection on NSL-KDD traffic",
+      "dates": null,
+      "is_active": true,
+      "domain": "github.com",
+      "initial": "N",
+      "best_metric": "3 classifiers (DTC, KNN, BNB), 4 attack categories (DoS, U2R, R2L, Probing), real-time classification",
+      "description": "A network intrusion detection system using machine learning to classify network traffic as normal or anomalous. Trained on the NSL-KDD dataset with three classifiers: Decision Tree, K-Nearest Neighbor, and Bernoulli Naive Bayes. Detects four attack categories: Denial of Service (DoS), User-to-Root (U2R) privilege escalation, Remote-to-Local (R2L) unauthorized access, and network Probing. Includes feature scaling, label encoding, and feature selection via Random Forest and RFE. GUI interface for interactive packet classification and real-time monitoring. Compares model accuracy and generates performance visualizations (confusion matrices, classification reports).",
+      "impact": "Demonstrates ML application to network security: data preprocessing, multi-model comparison, and attack classification. Shows how anomaly detection and supervised learning can augment signature-based detection. Relevant for SOC teams evaluating ML-assisted threat detection tools and building hybrid NIDS/HIDS strategies.",
+      "skills": [
+    {
+      "name": "Machine Learning (Supervised Classification)",
+      "category": "domain"
+    },
+    {
+      "name": "Python (scikit-learn, pandas, numpy)",
+      "category": "languages"
+    },
+    {
+      "name": "Network Traffic Analysis",
+      "category": "domain"
+    },
+    {
+      "name": "Feature Engineering & Selection",
+      "category": "methods"
+    },
+    {
+      "name": "Model Evaluation & Comparison",
+      "category": "methods"
+    },
+    {
+      "name": "GUI Development (tkinter)",
+      "category": "tools"
     }
+  ],
+  "link": {
+    "url": "https://github.com/thapaswin125/NIDS-using-ML",
+    "label": "View on GitHub"
+  }
+}
   ],
   "skills": {
     "order": [
@@ -909,10 +994,10 @@ window.HOPE_DATA = {
   ],
   "social": [
     {
-      "platform": "link",
-      "url": "https://cipherpulse.netlify.app",
-      "title": "View CipherPulse",
-      "caption": "CipherPulse — full-spectrum cybersecurity research blog, covering threat intel, red/blue team ops, and breaking CVEs.",
+      "platform": "Blog",
+      "url": "https://www.d0tslash.dev",
+      "title": "View d0tslash.dev",
+      "caption": "d0tslash.dev — detection engineering and threat intelligence. Detection rule validation, Wazuh telemetry analysis, MITRE ATT&CK mapping, and SOC automation lessons.",
       "headline_pill": false
     },
     {
@@ -920,27 +1005,6 @@ window.HOPE_DATA = {
       "url": "https://www.linkedin.com/in/k-thapaswin-reddy/",
       "title": "View on LinkedIn",
       "caption": "Full LinkedIn profile — SOC Analyst · Detection Engineering · Application Security.",
-      "headline_pill": false
-    },
-    {
-      "platform": "gist",
-      "url": "https://github.com/thapaswin125/forgeguard",
-      "title": "View on GitHub",
-      "caption": "ForgeGuard — AD blue-team lab generating SOC triage runbooks via Groq/Llama 3.3 70B.",
-      "headline_pill": false
-    },
-    {
-      "platform": "gist",
-      "url": "https://github.com/thapaswin125/ADWatchdog-Lite",
-      "title": "View on GitHub",
-      "caption": "ADWatchdog Lite — AD detection-engineering workbench with Claude-generated triage runbooks.",
-      "headline_pill": false
-    },
-    {
-      "platform": "gist",
-      "url": "https://github.com/thapaswin125/NIDS-using-ML",
-      "title": "View on GitHub",
-      "caption": "Network Intrusion Detection System using Decision Tree, KNN, and Naive Bayes classifiers on NSL-KDD.",
       "headline_pill": false
     }
   ],
