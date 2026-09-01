@@ -327,7 +327,7 @@ window.HOPE_DATA = {
     "url": "https://github.com/thapaswin125/soc-home-lab",
     "label": "View on GitHub"
   }
-}
+},
     {
       "id": "zerowire",
       "name": "ZeroWire",
