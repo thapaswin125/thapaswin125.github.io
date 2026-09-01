@@ -307,20 +307,8 @@ window.HOPE_DATA = {
       "category": "domain"
     },
     {
-      "name": "Baseline Development",
-      "category": "methods"
-    },
-    {
       "name": "Docker & Docker Compose",
       "category": "tools"
-    },
-    {
-      "name": "Filesystem Integrity Monitoring (FIM)",
-      "category": "domain"
-    },
-    {
-      "name": "Linux Logging & Audit",
-      "category": "domain"
     }
   ],
   "link": {
@@ -489,18 +477,6 @@ window.HOPE_DATA = {
     {
       "name": "Network Traffic Analysis",
       "category": "domain"
-    },
-    {
-      "name": "Feature Engineering & Selection",
-      "category": "methods"
-    },
-    {
-      "name": "Model Evaluation & Comparison",
-      "category": "methods"
-    },
-    {
-      "name": "GUI Development (tkinter)",
-      "category": "tools"
     }
   ],
   "link": {
