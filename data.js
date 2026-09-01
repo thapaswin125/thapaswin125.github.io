@@ -89,11 +89,11 @@ window.HOPE_DATA = {
       }
     ],
     "interests": [
-      "Detection engineering with MITRE ATT&CK mapping"
-      "Building open-source security tools"
-      "CTF competitions and technical writing"
-      "Security conference community"
-      "Competetive Gaming and team sports"
+      "Detection engineering with MITRE ATT&CK mapping",
+      "Building open-source security tools",
+      "CTF competitions and technical writing",
+      "Security conference community",
+      "Competitive Gaming and team sports"
     ]
   },
   "experience": [
