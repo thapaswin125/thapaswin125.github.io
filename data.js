@@ -295,8 +295,8 @@ window.HOPE_DATA = {
   "domain": "github.com",
   "initial": "B",
   "best_metric": "5 log sources flowing, 1.2–2.2s FIM latency, baselines documented",
-  "description": "A production-grade SOC home lab built on Wazuh SIEM orchestrating a realistic 4-host Brightpath Analytics environment (nginx + Node.js SaaS, PostgreSQL, bastion access). Every detection rule is anchored to a written baseline assumption — no blog-copied signatures. Five log sources flow in real-time: sshd, Snoopy exec logging, filesystem integrity monitoring, nginx access/error, PostgreSQL audit. Realtime FIM latency verified at 1.2–2.2 seconds write-to-alert. Infrastructure automated via Makefile (make up/down/verify). Phase 1–2 (scenario + infrastructure) complete and verified; Phases 3–6 (rules, attack simulation, validation, MITRE mapping, triage runbooks) in progress.",
-  "impact": "Demonstrates detection engineering discipline: baseline-first thinking, measured performance (FIM latency), secure secrets (rotation enforced, no plaintext in repo), honest gaps documentation (GAPS.md). The end-to-end B-PROC-01 rule (web RCE → shell capture) validates the full telemetry chain from endpoint to dashboard alert.",
+  "description": "A baseline-first SOC home lab on Wazuh SIEM with 4 Linux hosts, 5 real-time log sources, and 1.2–2.2s FIM latency. Every detection rule anchored to documented baselines — no blog-copied signatures. Phases 1–2 complete; Phases 3–6 (rules, attack sim, validation, MITRE mapping) in progress.",
+  "impact": "Demonstrates detection-engineering discipline: baseline-first thinking, measured performance (FIM latency), secure secrets (rotation enforced), and honest gap documentation. Validates the full telemetry chain from endpoint to dashboard alert.",
   "skills": [
     {
       "name": "Wazuh SIEM",
@@ -475,8 +475,8 @@ window.HOPE_DATA = {
       "domain": "github.com",
       "initial": "N",
       "best_metric": "3 classifiers (DTC, KNN, BNB), 4 attack categories (DoS, U2R, R2L, Probing), real-time classification",
-      "description": "A network intrusion detection system using machine learning to classify network traffic as normal or anomalous. Trained on the NSL-KDD dataset with three classifiers: Decision Tree, K-Nearest Neighbor, and Bernoulli Naive Bayes. Detects four attack categories: Denial of Service (DoS), User-to-Root (U2R) privilege escalation, Remote-to-Local (R2L) unauthorized access, and network Probing. Includes feature scaling, label encoding, and feature selection via Random Forest and RFE. GUI interface for interactive packet classification and real-time monitoring. Compares model accuracy and generates performance visualizations (confusion matrices, classification reports).",
-      "impact": "Demonstrates ML application to network security: data preprocessing, multi-model comparison, and attack classification. Shows how anomaly detection and supervised learning can augment signature-based detection. Relevant for SOC teams evaluating ML-assisted threat detection tools and building hybrid NIDS/HIDS strategies.",
+      "description": "ML-powered network IDS trained on NSL-KDD with three classifiers (DTC, KNN, BNB) detecting four attack categories (DoS, U2R, R2L, Probing). Includes feature engineering, model comparison, GUI for interactive classification, and accuracy visualizations.",
+      "impact": "Shows how ML augments signature-based detection through supervised learning and anomaly classification. Relevant for SOC teams evaluating ML-assisted threat detection and building hybrid NIDS/HIDS strategies.",
       "skills": [
     {
       "name": "Machine Learning (Supervised Classification)",
