@@ -288,7 +288,7 @@ window.HOPE_DATA = {
   "projects": [
     {
   "id": "brightpath-soc-home-lab",
-  "name": "Brightpath Analytics SOC Home Lab",
+  "name": "SOC Home Lab",
   "tagline": "Wazuh SIEM home lab · baseline-driven detection rules · Docker-based 4-host environment",
   "dates": null,
   "is_active": true,
@@ -456,7 +456,7 @@ window.HOPE_DATA = {
     },
     {
       "id": "nids-using-ml",
-      "name": "Network Intrusion Detection System (ML)",
+      "name": "NIDS(ML)",
       "tagline": "ML-powered network IDS · multi-classifier threat detection on NSL-KDD traffic",
       "dates": null,
       "is_active": true,
