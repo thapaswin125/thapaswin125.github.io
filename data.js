@@ -289,12 +289,12 @@ window.HOPE_DATA = {
     {
   "id": "brightpath-soc-home-lab",
   "name": "SOC Home Lab",
-  "tagline": "Wazuh SIEM home lab · baseline-driven detection rules · Docker-based 4-host environment",
+  "tagline": "Wazuh SIEM home lab",
   "dates": null,
   "is_active": true,
   "domain": "github.com",
   "initial": "B",
-  "best_metric": "5 log sources flowing, 1.2–2.2s FIM latency, baselines documented",
+  "best_metric": "5 log sources flowing",
   "description": "A baseline-first SOC home lab on Wazuh SIEM with 4 Linux hosts, 5 real-time log sources, and 1.2–2.2s FIM latency. Every detection rule anchored to documented baselines — no blog-copied signatures. Phases 1–2 complete; Phases 3–6 (rules, attack sim, validation, MITRE mapping) in progress.",
   "impact": "Demonstrates detection-engineering discipline: baseline-first thinking, measured performance (FIM latency), secure secrets (rotation enforced), and honest gap documentation. Validates the full telemetry chain from endpoint to dashboard alert.",
   "skills": [
@@ -457,12 +457,12 @@ window.HOPE_DATA = {
     {
       "id": "nids-using-ml",
       "name": "NIDS(ML)",
-      "tagline": "ML-powered network IDS · multi-classifier threat detection on NSL-KDD traffic",
+      "tagline": "ML-powered network IDS",
       "dates": null,
       "is_active": true,
       "domain": "github.com",
       "initial": "N",
-      "best_metric": "3 classifiers (DTC, KNN, BNB), 4 attack categories (DoS, U2R, R2L, Probing), real-time classification",
+      "best_metric": "3 classifiers (DTC, KNN, BNB)",
       "description": "ML-powered network IDS trained on NSL-KDD with three classifiers (DTC, KNN, BNB) detecting four attack categories (DoS, U2R, R2L, Probing). Includes feature engineering, model comparison, GUI for interactive classification, and accuracy visualizations.",
       "impact": "Shows how ML augments signature-based detection through supervised learning and anomaly classification. Relevant for SOC teams evaluating ML-assisted threat detection and building hybrid NIDS/HIDS strategies.",
       "skills": [
