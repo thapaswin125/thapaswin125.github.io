@@ -461,13 +461,16 @@
         : '';
       var skills = skillChips(p.skills);
       var linkRow = '';
-      if (p.link && p.link.url) {
-        linkRow = '<div class="project-link-row">' +
-          '<a class="project-link" href="' + esc(p.link.url) + '" target="_blank" rel="noopener">' +
-            '<span class="material-symbols-rounded">link</span>' + esc(p.link.label) +
-            '<span class="material-symbols-rounded ext">open_in_new</span>' +
-          '</a>' +
-        '</div>';
+      var projectLinks = [p.link].concat(p.links || []).filter(function (l) { return l && l.url; });
+      if (projectLinks.length) {
+        linkRow = projectLinks.map(function(l) {
+          return '<div class="project-link-row">' +
+            '<a class="project-link" href="' + esc(l.url) + '" target="_blank" rel="noopener">' +
+              '<span class="material-symbols-rounded">link</span>' + esc(l.label) +
+              '<span class="material-symbols-rounded ext">open_in_new</span>' +
+            '</a>' +
+          '</div>';
+        }).join('');
       }
       return '<div class="item-card project" data-expand id="tl-' + esc(p.id) + '">' +
         '<span class="accent-bar"></span>' +
@@ -588,13 +591,13 @@
       var catVar = catColorVar(cat.category);
       var grid = items.map(function (it) {
         var segs = '';
-        for (var i = 0; i < 4; i++) {
+        for (var i = 0; typeof it.level === 'number' && i < 4; i++) {
           segs += '<span class="seg" style="' + segStyle(it.level, i) + '"></span>';
         }
         var years = (typeof it.years === 'number' || (it.years != null && it.years !== ''))
           ? '<span class="years">' + esc(it.years) + 'y</span>' : '';
         return '<div class="skill-cell">' +
-          '<span class="level-bar">' + segs + '</span>' +
+          (segs ? '<span class="level-bar">' + segs + '</span>' : '') +
           '<span class="name">' + esc(it.name) + '</span>' +
           years +
         '</div>';
